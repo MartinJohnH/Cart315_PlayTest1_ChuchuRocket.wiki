@@ -22,7 +22,7 @@ Some recommendation that I got where to spawn the walls at a specific location i
 
 During this playtest, I encouraged participants to play my game a few times so that I could get a better overall feedback as I was testing for balance, difficulty and coherence. There were 3 major changes that I made to the game for the 2nd playtest: 
 
-    1. I improved the wall spawning by always spawning them at the same location near the middle of the game board.
+    1. I made the wall spawn always the same location near the middle of the game board.
     2. I added a decay to the walls so that after 20 hits, they would break
     3. I 
 
