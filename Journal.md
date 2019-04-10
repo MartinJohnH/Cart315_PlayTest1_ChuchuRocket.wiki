@@ -49,6 +49,8 @@ This was a great playtest. I good feedback and it seemed like the players where 
 
 This playtest was to test the quality and polish of the game. Since the previous playtest, I fixed some errors and bugs, finished the design by adding some animations and worked on the overall polish. I find because of time and how close this playtest was compared to the other one, I did not get time to add the progressive decay nor sounds. This was a good playtes. People enjoy my game and had fun playing it. They were laughing and wanting to play again to beat their opponent. I was happy with how the game evolved and got to this point. 
 
+One of the important things that I fixed was the spawning of the walls. I had finally found a solution. Once you place a wall, the next wall will spawn to the right on the adjacent tile. This was a great solution because when I asked about at then end of the playtest, the participants did not even notice it. That is when I knew I had a solution for that problem.  
+
 Since the 3rd playtest, I added sounds and a progressive decay to the wall and asked some friends to test it out. They enjoyed it and like the adition. I also asked some friends who are not taking this class to test the game and I got very positive feedback. 
 
 Reflection on the final game
