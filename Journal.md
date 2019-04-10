@@ -32,6 +32,15 @@ When the participants where playtesting my game, I realized that they where less
 
 Players liked the addition of wall breaking after a certain amount of hits. They did not get stuck and made the game progress better. However they did not like that there was no visual queue to show that they were breaking when a train hit them. This meant there was another problem with the walls. The lack of visual decay was increasing the player's confusion. The players would see the walls disappear and they would not know what caused it. Some suggested cracking or sounds to indicate the decay. 
 
+I enhanced the design of my game to help players understand a bit more how my game works. I made 3 major design changes as well as improving the aesthetic.
+
+    1. I replaced the blue and red blocks with small model trains
+    2. I replaced the grey cylinders with a four way entrance/arch 
+    3. I added a instruction page in the beginning, indication the controls
+
+
+  
+
 ## Playtest #3 evaluation
 
 Reflection on the final game
