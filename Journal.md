@@ -17,9 +17,15 @@ Most people had to ask me how to play. I did not want to say much, but because I
 
 Some recommendation that I got where to spawn the walls at a specific location instead of making it random like at the corners or in the middle. I got recommendations regarding to the time it took for a wall to spawn. I also got recommendations to have the wall destroy themselves after an amount of time. It was great to hear these potential solutions, but I had to dig deeper and figure out what where the problems I was facing. 
 
-    
 
-## Playtest #2 evaluation
+## Playtest #2 evaluation - alpha test
+
+During this playtest, I encouraged participants to play my game a few times so that I could get a better overall feedback as I was testing for balance, difficulty and coherence. There were 3 major changes that I made to the game for the 2nd playtest: 
+
+    1. I improved the wall spawning by always spawning them at the same location near the middle of the game board.
+    2. I added a decay to the walls so that after 20 hits, they would break
+    3. I 
+
 
 Playtest #3 evaluation
 
