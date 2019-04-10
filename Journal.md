@@ -32,6 +32,8 @@ When the participants where playtesting my game, I realized that they where less
 
 Players liked the addition of wall breaking after a certain amount of hits. They did not get stuck and made the game progress better. However they did not like that there was no visual queue to show that they were breaking when a train hit them. This meant there was another problem with the walls. The lack of visual decay was increasing the player's confusion. The players would see the walls disappear and they would not know what caused it. Some suggested cracking or sounds to indicate the decay. 
 
+Another modification I did was to change the direction for one of the trains when they hit a wall. Previously, when a blue or red train hit a wall, it would turn right. This lead to the trains overlapping and made it difficult for player to differentiate the difference between which player was which. To solve this problem, I decide to make one of the trains turn in the opposite direction. This made the game better as the two players could distinguish themselves from one another.  
+
 I enhanced the design of my game to help players understand a bit more how my game works. I made 3 major design changes as well as improving the aesthetic.
 
     1. I replaced the blue and red blocks with small model trains
@@ -40,7 +42,7 @@ I enhanced the design of my game to help players understand a bit more how my ga
 
 By making these 3 design additions, it facilitated the learning curve of my game because the controls themselves can be confusing and can be difficult for a beginner to grasp. By changing the simple geometric shapes into simple models, it made it easier to instinctively know what they need to do. I didn’t need to explain at all how the game worked even for the player that did not previously playtest my game. The feedback I got was positive and encouraging. The addition of the instruction page that gets displayed as soon as you hit play helped the players learn the control with ease. 
 
-This was a great playtest 
+This was a great playtest. I good feedback and it seemed like the players where having fun. 
   
 
 ## Playtest #3 evaluation
