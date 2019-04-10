@@ -7,7 +7,7 @@ My new mechanics that I added are the addition of a second player and the additi
 During the first playtest I got good feedback regarding my new mechanic.
 The comments from the playtesters where positive and found the game challenging. There were 3 main concerns brought up during the playtest:
 
-    1. The walls placed by the players did not get eventually destroyed leading to player's getting stuck.
+    1. The walls did not get eventually destroyed leading to player's getting stuck.
     2. The spawning location of the walls was confusing 
     3. The timing between new walls spawning was random and it caused confusion 
  
