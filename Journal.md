@@ -15,7 +15,7 @@ The takeaway from this playtest was that the implementation of my game mechanics
 
 Most people had to ask me how to play. I did not want to say much, but because I was at a starting phase, I told them the commands and the objective. However, because the connection between how to play and the goal where a bit disconnected or not clear, I sometimes had to explain a bit more. This indicated that I needed to rethink my UI and how to teach people my game in the easiest most comprehensive way.  
 
-Some recommendation that I got where to spawn the walls at a specific location instead of making it random like at the corners or in the middle. I got recommendations regarding to the time it took for a wall to spawn. I also got recommendations to have the wall destroy themselves after an amount of time. It was great to hear these potential solutions, but I had to dig deeper and figure out what where the problems I was facing. 
+Some recommendation that I got where to spawn the walls at a specific location instead of making it random like at the corners or in the middle. I got recommendations regarding to the time it took for a wall to spawn. I also got recommendations to have the wall destroy themselves after an amount of time. It was great to hear these potential solutions, but I had to dig deeper and figure out what where the problems I was facing. Another suggestion was to change the initial wall colour from brown to a more neutral colour like white. This is because the brown was too close in tint to the red wall colour and I think this lead to some further confusion while playing.
 
 Overall I think this was a successful first playtest. Although I have to work on some features and fix some problems, I got the impression that my new mechanics where good ideas. 
 
@@ -38,7 +38,9 @@ I enhanced the design of my game to help players understand a bit more how my ga
     2. I replaced the grey cylinders with a four way entrance/arch 
     3. I added a instruction page in the beginning, indication the controls
 
+By making these 3 design additions, it facilitated the learning curve of my game because the controls themselves can be confusing and can be difficult for a beginner to grasp. By changing the simple geometric shapes into simple models, it made it easier to instinctively know what they need to do. I didn’t need to explain at all how the game worked even for the player that did not previously playtest my game. The feedback I got was positive and encouraging. The addition of the instruction page that gets displayed as soon as you hit play helped the players learn the control with ease. 
 
+This was a great playtest 
   
 
 ## Playtest #3 evaluation
