@@ -1,8 +1,21 @@
-Journal documenting the development process 
+# Journal documenting the development process 
 
-Playtest #1 evaluation
+## Playtest #1 evaluation - prototyping the new mechanic
 
-Playtest #2 evaluation
+My new mechanics that I added are the addition of a second player and the addition of placing walls. 
+ 
+During the first playtest I got good feedback regarding my new mechanic.
+The comments from the playtesters where positive and found the game challenging. There were 3 main concerns brought up during the playtest:
+
+    1. The walls placed by the players did not get eventually destroyed leading to player's getting stuck.
+    2. The spawning location of the walls was confusing 
+    3. The timing between new walls spawning was random and it caused confusion 
+ 
+The takeaway from this playtest was that the implementation of my game mechanics created too much confusion. There was too much happening at once. The main problem was that players could not locate themselves quick enough. So I decide to revisit the way of how walls spawn and despawn. 
+
+Most people had to ask me how to play. I did not want to say much, but because I was at a starting phase, I told them the commands and the objective. However, because the connection between how to play and the goal where a bit disconnected or not clear, I sometimes had to explain a bit more. This indicated that I needed to rethink my UI and how to teach people my game in the easiest most comprehensive way.  
+
+## Playtest #2 evaluation
 
 Playtest #3 evaluation
 
