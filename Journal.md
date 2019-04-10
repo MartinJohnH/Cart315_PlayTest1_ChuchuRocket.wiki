@@ -24,8 +24,9 @@ During this playtest, I encouraged participants to play my game a few times so t
 
     1. I made the wall spawn always the same location near the middle of the game board.
     2. I added a decay to the walls so that after 20 hits, they would break
-    3. I 
+    3. I enhanced the overall design of my game
 
+When the participants where playtesting my game, I realized that they where less confused because they could expect that where there wall was going to spawn. They told be that they spent less time searching/scanning the board to find their wall and more time playing and enjoying the game. The new problem related to the spawning of the walls was that players had difficulty getting their walls at their desired locations before their the other player pressed the spacebar. Now I know that placing your walls in a strategic location before your opponent is one of the goals. However, this was creating too much of a race condition of who could press the keys the fastest. I knew I had to revisit the spawning of the walls yet again.  
 
 Playtest #3 evaluation
 
