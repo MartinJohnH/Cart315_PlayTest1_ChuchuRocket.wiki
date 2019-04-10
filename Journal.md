@@ -53,4 +53,7 @@ One of the important things that I fixed was the spawning of the walls. I had fi
 
 Since the 3rd playtest, I added sounds and a progressive decay to the wall and asked some friends to test it out. They enjoyed it and like the adition. I also asked some friends who are not taking this class to test the game and I got very positive feedback. 
 
-Reflection on the final game
+
+## Reflection on the final game
+
+I am very happy the end result of my game. I enjoyed the process, but found a bit long as I am used to game jam :) I like the iterative approach to game making as it made the end result far superior than the initial playtest. I also like the minimalist design as I find it balances well with the complexity of the game mechanics. However, I must say that after playing this game for the entire semester, I got a bit board playing it, but it put a smile on my face when I saw other laughing and having fun playing my game. That is what I declare the successful part of my game. Sometimes we (game designers) get so caught up in the small details while developing a game that we forget the number one most import thing, the player having fun. These playtest allowed me to re-evaluate the direction of my game and how I could adjust it and improve it. 
