@@ -1,6 +1,6 @@
 # Sound credits:
 
-## Sounds used in game where found on these websites:
+## Sound credits:
 
 [Toy Train Whistle Sounds | Effects | Sound Bites | Sound Clips from SoundBible.com](http://soundbible.com/1670-Toy-Train-Whistle.html))
 
