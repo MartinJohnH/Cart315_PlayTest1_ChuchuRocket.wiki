@@ -15,6 +15,10 @@ The takeaway from this playtest was that the implementation of my game mechanics
 
 Most people had to ask me how to play. I did not want to say much, but because I was at a starting phase, I told them the commands and the objective. However, because the connection between how to play and the goal where a bit disconnected or not clear, I sometimes had to explain a bit more. This indicated that I needed to rethink my UI and how to teach people my game in the easiest most comprehensive way.  
 
+Some recommendation that I got where to spawn the walls at a specific location instead of making it random like at the corners or in the middle. I got recommendations regarding to the time it took for a wall to spawn. I also got recommendations to have the wall destroy themselves after an amount of time. It was great to hear these potential solutions, but I had to dig deeper and figure out what where the problems I was facing. 
+
+    
+
 ## Playtest #2 evaluation
 
 Playtest #3 evaluation
