@@ -17,6 +17,8 @@ Most people had to ask me how to play. I did not want to say much, but because I
 
 Some recommendation that I got where to spawn the walls at a specific location instead of making it random like at the corners or in the middle. I got recommendations regarding to the time it took for a wall to spawn. I also got recommendations to have the wall destroy themselves after an amount of time. It was great to hear these potential solutions, but I had to dig deeper and figure out what where the problems I was facing. 
 
+Overall I think this was a successful first playtest. Although I have to work on some features and fix some problems, I got the impression that my new mechanics where good ideas. 
+
 
 ## Playtest #2 evaluation - alpha test
 
@@ -28,6 +30,8 @@ During this playtest, I encouraged participants to play my game a few times so t
 
 When the participants where playtesting my game, I realized that they where less confused because they could expect that where there wall was going to spawn. They told be that they spent less time searching/scanning the board to find their wall and more time playing and enjoying the game. The new problem related to the spawning of the walls was that players had difficulty getting their walls at their desired locations before their the other player pressed the spacebar. Now I know that placing your walls in a strategic location before your opponent is one of the goals. However, this was creating too much of a race condition of who could press the keys the fastest. I knew I had to revisit the spawning of the walls yet again.  
 
-Playtest #3 evaluation
+Players liked the addition of wall breaking after a certain amount of hits. They did not get stuck and made the game progress better. However they did not like that there was no visual queue to show that they were breaking when a train hit them. This meant there was another problem with the walls. The lack of visual decay was increasing the player's confusion. The players would see the walls disappear and they would not know what caused it. Some suggested cracking or sounds to indicate the decay. 
+
+## Playtest #3 evaluation
 
 Reflection on the final game
